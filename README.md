@@ -58,7 +58,7 @@ The game runs in any modern browser and ships as a single portable Windows execu
 
 ### Option A — Portable Windows executable (no installer)
 
-1. Download `Ridge Rush 1.0.0.exe` from the [Releases](https://github.com/rushbyte00/ridge-rush/releases) page.
+1. Download `Ridge.Rush.1.0.0.exe` from the [Releases](https://github.com/rushbyte00/ridge-rush/releases) page.
 2. Run it. The app unpacks to a temporary folder and starts — nothing is installed and
    nothing is written to the registry.
 
