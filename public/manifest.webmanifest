@@ -1,0 +1,14 @@
+{
+  "name": "Ridge Rush",
+  "short_name": "Ridge Rush",
+  "description": "Arcade offroad hill climbing. Balance your truck over the ridge, collect stars, don't run dry.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#1a1623",
+  "theme_color": "#ff9a3c",
+  "icons": [
+    { "src": "/logo-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

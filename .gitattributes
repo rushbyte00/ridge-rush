@@ -1,0 +1,37 @@
+# Normalise line endings on checkout and commit so Windows contributors and CI agree
+* text=auto eol=lf
+
+# Source
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.js   text eol=lf
+*.mjs  text eol=lf
+*.cjs  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
+*.html text eol=lf
+*.svg  text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Windows batch and PowerShell files keep native CRLF
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# Binary assets must never be touched
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.exe  binary
+*.dll  binary
+*.asar binary
+*.zip  binary
+
+# Keep language statistics honest
+package-lock.json linguist-generated=true
+docs/screenshots/* linguist-documentation=true

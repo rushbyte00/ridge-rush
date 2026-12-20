@@ -1,0 +1,81 @@
+{
+  "name": "ridge-rush",
+  "productName": "Ridge Rush",
+  "version": "1.0.0",
+  "description": "Ridge Rush — arcade offroad hill climbing for desktop.",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "author": "ASTRA",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/make-icons.mjs",
+    "desktop": "npm run build && electron .",
+    "pack": "npm run build && electron-builder --win portable --publish never"
+  },
+  "build": {
+    "appId": "com.astragames.ridgerush",
+    "productName": "Ridge Rush",
+    "copyright": "Copyright © 2026 ASTRA",
+    "asar": true,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json",
+      "!node_modules/**/*"
+    ],
+    "compression": "maximum",
+    "extraResources": [
+      {
+        "from": "build/icon.png",
+        "to": "icon.png"
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Ridge Rush ${version}.exe",
+      "legalTrademarks": "Ridge Rush"
+    },
+    "portable": {
+      "artifactName": "Ridge Rush ${version}.exe",
+      "requestExecutionLevel": "user"
+    }
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@tailwindcss/vite": "4.1.17",
+    "clsx": "2.1.1",
+    "lucide-react": "^1.94.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "electron": "38.8.6",
+    "electron-builder": "26.18.0",
+    "png-to-ico": "^3.0.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
