@@ -35,3 +35,11 @@
 # Keep language statistics honest
 package-lock.json linguist-generated=true
 docs/screenshots/* linguist-documentation=true
+
+# Recognise project languages in GitHub's language bar
+*.css linguist-detectable=true linguist-language=CSS
+*.ts  linguist-detectable=true linguist-language=TypeScript
+*.tsx linguist-detectable=true linguist-language=TypeScript
+*.cjs linguist-detectable=true linguist-language=JavaScript
+*.mjs linguist-detectable=true linguist-language=JavaScript
+*.html linguist-detectable=true linguist-language=HTML
